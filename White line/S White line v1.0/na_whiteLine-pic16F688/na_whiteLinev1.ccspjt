@@ -1,0 +1,23 @@
+[PROJECT]
+Target=na_whiteLinev1.hex
+Processor_Text=PIC16F688
+CCSVersion=5.030
+Compiler=PCM
+[Target Data]
+FileList=na_whiteLinev1.c
+[na_whiteLinev1.c]
+Type=4
+[mru-list]
+1=na_whiteLinev1.c
+[Units]
+Count=1
+1=na_whiteLinev1 (main)
+
+[defines]
+buildcount=1
+
+[ProjectLog]
+Days=1
+D1=22-02-2015
+D1_L=1
+D1_L1=[66149]Project Closed.

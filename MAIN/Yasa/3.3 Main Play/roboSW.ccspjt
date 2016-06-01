@@ -1,0 +1,124 @@
+[PROJECT]
+Target=roboSW.hex
+Processor_Text=PIC18F87K22
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=roboSW.c
+[roboSW.c]
+Type=4
+[mru-list]
+1=roboSW.c
+
+[defines]
+buildcount=51
+
+[ProjectLog]
+Days=3
+D1=16-02-2016
+D1_L=1
+D1_L1=[62334]Project Closed.
+D2=18-02-2016
+D2_L=22
+D2_L1=[54933]Project Opened.
+D2_L2=[54951]Started Editing.
+D2_L3=[55087]Project Opened.
+D2_L4=[55407]Started Editing.
+D2_L5=[56098]Stopped Editing.
+TotalEdit=228
+TotalDebug=0
+D2_E=36
+D2_D=0
+D2_L6=[56098]Project Closed.
+D2_L7=[56868]Project Opened.
+D2_L8=[56892]Started Editing.
+D2_L9=[57192]Stopped Editing.
+D2_L10=[57397]Project Closed.
+D2_L11=[58393]Project Opened.
+D2_L12=[58582]Started Editing.
+D2_L13=[58669]Stopped Editing.
+D2_L14=[58669]Project Closed.
+D2_L15=[58681]Project Opened.
+D2_L16=[58863]Started Editing.
+D2_L17=[59339]Stopped Editing.
+D2_L18=[59874]Started Editing.
+D2_L19=[60643]Stopped Editing.
+D2_L20=[61391]Started Editing.
+D2_L21=[61951]Stopped Editing.
+D2_L22=[61951]Project Closed.
+D3=19-02-2016
+D3_L=30
+D3_L1=[5027]Project Opened.
+D3_L2=[5068]Started Editing.
+D3_L3=[13075]Stopped Editing.
+D3_E=192
+D3_D=0
+D3_L4=[13075]Project Closed.
+D3_L5=[13576]Project Opened.
+D3_L6=[13611]Started Editing.
+D3_L7=[13694]Stopped Editing.
+D3_L8=[13694]Project Closed.
+D3_L9=[49882]Project Opened.
+D3_L10=[51952]Started Editing.
+D3_L11=[52675]Stopped Editing.
+D3_L12=[52917]Started Editing.
+D3_L13=[54042]Stopped Editing.
+D3_L14=[55723]Started Editing.
+D3_L15=[56028]Stopped Editing.
+D3_L16=[56195]Started Editing.
+D3_L17=[56496]Stopped Editing.
+D3_L18=[56708]Started Editing.
+D3_L19=[57008]Stopped Editing.
+D3_L20=[57819]Project Closed.
+D3_L21=[57863]Project Opened.
+D3_L22=[57890]Started Editing.
+D3_L23=[58630]Stopped Editing.
+D3_L24=[58647]Started Editing.
+D3_L25=[58949]Stopped Editing.
+D3_L26=[59038]Started Editing.
+D3_L27=[60804]Stopped Editing.
+D3_L28=[60855]Started Editing.
+D3_L29=[61035]Stopped Editing.
+D3_L30=[61035]Project Closed.
+
+[Opened Files]
+1=roboSW.c
+t1=41
+2=motorDrvYasa.c
+t2=459
+Count=7
+3=Movement.c
+t3=459
+4=smartMemory.c
+t4=1
+5=underground.c
+t5=1
+6=utility.c
+t6=409
+7=virtualSpace.c
+t7=329
+8=ys_config.h
+t8=1
+9=smartMemory.c
+t9=1
+10=underground.c
+t10=1
+11=..\..\..\..\..\..\..\..\Program Files (x86)\PICC\Drivers\math.h
+t11=1
+12=global.c
+t12=1
+13=I2C.c
+t13=1
+14=compass.c
+t14=1
+15=nabb_lcd4x20D2Free.c
+t15=1
+16=ultrasuoni.c
+t16=1
+17=IFR.c
+t17=1
+18=roboTest_v01.c
+t18=1
+[Units]
+Count=1
+1=roboSW (main)

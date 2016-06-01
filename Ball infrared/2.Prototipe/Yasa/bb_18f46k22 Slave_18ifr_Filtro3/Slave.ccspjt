@@ -1,0 +1,126 @@
+[PROJECT]
+Target=Slave.hex
+Processor_Text=PIC18F46K22
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=Slave.c
+[Slave.c]
+Type=4
+[mru-list]
+1=Slave.c
+
+[defines]
+buildcount=28
+
+[ProjectLog]
+Days=9
+D1=25-01-2015
+D1_L=9
+D1_L1=[63045]Started Editing.
+D1_L2=[63345]Stopped Editing.
+D1_L3=[64118]Started Editing.
+D1_L4=[64506]Stopped Editing.
+D1_L5=[64903]Started Editing.
+D1_L6=[65211]Stopped Editing.
+D1_L7=[69597]Started Editing.
+D1_L8=[70298]Stopped Editing.
+TotalEdit=36
+TotalDebug=0
+D1_E=9
+D1_D=0
+D1_L9=[70369]Project Closed.
+D2=03-02-2015
+D2_L=12
+D2_L1=[32828]Project Opened.
+D2_L2=[33364]Project Closed.
+D2_L3=[54874]Project Opened.
+D2_L4=[54886]Started Editing.
+D2_L5=[55098]Stopped Editing.
+D2_E=7
+D2_D=0
+D2_L6=[55098]Project Closed.
+D2_L7=[56476]Project Opened.
+D2_L8=[56644]Started Editing.
+D2_L9=[56818]Stopped Editing.
+D2_L10=[56818]Project Closed.
+D2_L11=[56836]Project Opened.
+D2_L12=[56874]Project Closed.
+D3=07-02-2015
+D3_L=4
+D3_L1=[43471]Project Opened.
+D3_L2=[43477]Started Editing.
+D3_L3=[43725]Stopped Editing.
+D3_E=5
+D3_D=0
+D3_L4=[43725]Project Closed.
+D4=15-02-2015
+D4_L=14
+D4_L1=[65573]Project Opened.
+D4_L2=[65585]Started Editing.
+D4_L3=[65597]Stopped Editing.
+D4_E=3
+D4_D=0
+D4_L4=[65597]Project Closed.
+D4_L5=[66076]Project Opened.
+D4_L6=[66083]Started Editing.
+D4_L7=[66093]Stopped Editing.
+D4_L8=[66093]Project Closed.
+D4_L9=[66254]Project Opened.
+D4_L10=[66288]Started Editing.
+D4_L11=[66303]Stopped Editing.
+D4_L12=[66303]Project Closed.
+D4_L13=[67324]Project Opened.
+D4_L14=[67449]Project Closed.
+D5=17-02-2015
+D5_L=2
+D5_L1=[46273]Project Opened.
+D5_L2=[46446]Project Closed.
+D6=19-02-2015
+D6_L=4
+D6_L1=[58817]Project Opened.
+D6_L2=[58823]Started Editing.
+D6_L3=[59126]Stopped Editing.
+D6_E=1
+D6_D=0
+D6_L4=[61439]Project Closed.
+D7=20-02-2015
+D7_L=2
+D7_L1=[46766]Project Opened.
+D7_L2=[46780]Project Closed.
+D8=26-02-2015
+D8_L=6
+D8_L1=[63003]Project Opened.
+D8_L2=[63072]Started Editing.
+D8_L3=[63377]Stopped Editing.
+D8_L4=[63579]Started Editing.
+D8_L5=[64040]Stopped Editing.
+D8_E=8
+D8_D=0
+D8_L6=[64040]Project Closed.
+D9=14-03-2015
+D9_L=8
+D9_L1=[70578]Project Opened.
+D9_L2=[70586]Started Editing.
+D9_L3=[71000]Stopped Editing.
+D9_E=3
+D9_D=0
+D9_L4=[71116]Project Closed.
+D9_L5=[73013]Project Opened.
+D9_L6=[73019]Started Editing.
+D9_L7=[73046]Stopped Editing.
+D9_L8=[73046]Project Closed.
+
+[Opened Files]
+1=Slave.c
+t1=57
+Count=1
+2=..\..\..\..\2014\IFR\LIVIUS - Infrarossi(SLAVE)-18f46k22 - 2.0 Coeficenti\IFRslave.c
+t2=1
+3=..\..\..\Main\1.4 Main Global\utility.c
+t3=13
+4=..\bb_18f46k22 Slave_18ifr_1type\Slave.c
+t4=9
+[Units]
+Count=1
+1=Slave (main)

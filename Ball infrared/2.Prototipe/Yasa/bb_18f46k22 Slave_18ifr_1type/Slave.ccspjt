@@ -1,0 +1,110 @@
+[PROJECT]
+Target=Slave.hex
+Processor_Text=PIC18F46K22
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=Slave.c
+[Slave.c]
+Type=4
+[mru-list]
+1=Slave.c
+
+[defines]
+buildcount=52
+
+[ProjectLog]
+Days=9
+D1=23-01-2015
+D1_L=1
+D1_L1=[68694]Project Closed.
+D2=24-01-2015
+D2_L=8
+D2_L1=[39979]Project Opened.
+D2_L2=[40014]Project Closed.
+D2_L3=[40030]Project Opened.
+D2_L4=[40643]Started Editing.
+D2_L5=[41088]Stopped Editing.
+TotalEdit=61
+TotalDebug=0
+D2_E=3
+D2_D=0
+D2_L6=[41749]Project Closed.
+D2_L7=[41823]Project Opened.
+D2_L8=[41827]Project Closed.
+D3=17-02-2015
+D3_L=4
+D3_L1=[56858]Project Opened.
+D3_L2=[56886]Started Editing.
+D3_L3=[56976]Stopped Editing.
+D3_E=2
+D3_D=0
+D3_L4=[56976]Project Closed.
+D4=19-02-2015
+D4_L=4
+D4_L1=[57302]Project Opened.
+D4_L2=[57310]Started Editing.
+D4_L3=[57614]Stopped Editing.
+D4_E=1
+D4_D=0
+D4_L4=[58788]Project Closed.
+D5=26-02-2015
+D5_L=4
+D5_L1=[64057]Project Opened.
+D5_L2=[64067]Started Editing.
+D5_L3=[64584]Stopped Editing.
+D5_E=4
+D5_D=0
+D5_L4=[65169]Project Closed.
+D6=06-03-2015
+D6_L=8
+D6_L1=[63315]Project Opened.
+D6_L2=[63323]Started Editing.
+D6_L3=[63347]Stopped Editing.
+D6_E=3
+D6_D=0
+D6_L4=[63347]Project Closed.
+D6_L5=[64251]Project Opened.
+D6_L6=[64280]Started Editing.
+D6_L7=[64674]Stopped Editing.
+D6_L8=[65675]Project Closed.
+D7=07-03-2015
+D7_L=4
+D7_L1=[57569]Project Opened.
+D7_L2=[57578]Started Editing.
+D7_L3=[57989]Stopped Editing.
+D7_E=2
+D7_D=0
+D7_L4=[59018]Project Closed.
+D8=14-03-2015
+D8_L=8
+D8_L1=[71125]Project Opened.
+D8_L2=[71132]Started Editing.
+D8_L3=[73008]Stopped Editing.
+D8_E=45
+D8_D=0
+D8_L4=[73008]Project Closed.
+D8_L5=[73054]Project Opened.
+D8_L6=[73138]Started Editing.
+D8_L7=[74199]Stopped Editing.
+D8_L8=[75045]Project Closed.
+D9=15-03-2015
+D9_L=6
+D9_L1=[62037]Project Opened.
+D9_L2=[62086]Started Editing.
+D9_L3=[62095]Stopped Editing.
+D9_E=1
+D9_D=0
+D9_L4=[62095]Project Closed.
+D9_L5=[64384]Project Opened.
+D9_L6=[64460]Project Closed.
+
+[Opened Files]
+1=Slave.c
+t1=89
+Count=1
+2=..\bb_18f46k22 Slave_18ifr_Filtro3\Slave.c
+t2=177
+[Units]
+Count=1
+1=Slave (main)

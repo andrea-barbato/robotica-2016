@@ -1,0 +1,38 @@
+[PROJECT]
+Target=Slave.hex
+Processor_Text=PIC18F46K22
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=Slave.c
+[Slave.c]
+Type=4
+[mru-list]
+1=Slave.c
+
+[defines]
+buildcount=19
+
+[ProjectLog]
+Days=1
+D1=23-01-2015
+D1_L=5
+D1_L1=[65431]Project Closed.
+D1_L2=[65477]Project Opened.
+D1_L3=[65545]Started Editing.
+D1_L4=[68112]Stopped Editing.
+TotalEdit=43
+TotalDebug=0
+D1_E=43
+D1_D=0
+D1_L5=[68112]Project Closed.
+
+[Opened Files]
+1=Slave.c
+t1=221
+Count=2
+2=bb_ham.c
+t2=209
+[Units]
+Count=1
+1=Slave (main)

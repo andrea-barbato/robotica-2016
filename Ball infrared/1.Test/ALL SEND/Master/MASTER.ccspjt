@@ -1,0 +1,36 @@
+[PROJECT]
+Target=MASTER.hex
+Processor_Text=PIC18F87K22
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=MASTER.c
+[MASTER.c]
+Type=4
+[mru-list]
+1=MASTER.c
+
+[defines]
+buildcount=3
+
+[ProjectLog]
+Days=1
+D1=27-01-2015
+D1_L=3
+D1_L1=[63945]Started Editing.
+D1_L2=[64362]Stopped Editing.
+TotalEdit=7
+TotalDebug=0
+D1_E=7
+D1_D=0
+D1_L3=[64362]Project Closed.
+
+[Opened Files]
+1=MASTER.c
+t1=77
+2=MASTER.h
+t2=1
+Count=2
+[Units]
+Count=1
+1=MASTER (main)

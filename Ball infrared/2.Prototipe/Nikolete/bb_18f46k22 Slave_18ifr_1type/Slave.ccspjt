@@ -1,0 +1,118 @@
+[PROJECT]
+Target=Slave.hex
+Processor_Text=PIC18F46K22
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=Slave.c
+[Slave.c]
+Type=4
+[mru-list]
+1=Slave.c
+
+[defines]
+buildcount=28
+
+[ProjectLog]
+Days=12
+D1=23-01-2015
+D1_L=1
+D1_L1=[68694]Project Closed.
+D2=24-01-2015
+D2_L=8
+D2_L1=[39979]Project Opened.
+D2_L2=[40014]Project Closed.
+D2_L3=[40030]Project Opened.
+D2_L4=[40643]Started Editing.
+D2_L5=[41088]Stopped Editing.
+TotalEdit=25
+TotalDebug=0
+D2_E=3
+D2_D=0
+D2_L6=[41749]Project Closed.
+D2_L7=[41823]Project Opened.
+D2_L8=[41827]Project Closed.
+D3=17-02-2015
+D3_L=4
+D3_L1=[56858]Project Opened.
+D3_L2=[56886]Started Editing.
+D3_L3=[56976]Stopped Editing.
+D3_E=2
+D3_D=0
+D3_L4=[56976]Project Closed.
+D4=19-02-2015
+D4_L=4
+D4_L1=[57302]Project Opened.
+D4_L2=[57310]Started Editing.
+D4_L3=[57614]Stopped Editing.
+D4_E=1
+D4_D=0
+D4_L4=[58788]Project Closed.
+D5=26-02-2015
+D5_L=4
+D5_L1=[64057]Project Opened.
+D5_L2=[64067]Started Editing.
+D5_L3=[64584]Stopped Editing.
+D5_E=4
+D5_D=0
+D5_L4=[65169]Project Closed.
+D6=27-02-2015
+D6_L=2
+D6_L1=[70347]Project Opened.
+D6_L2=[70438]Project Closed.
+D7=03-03-2015
+D7_L=2
+D7_L1=[54117]Project Opened.
+D7_L2=[55585]Project Closed.
+D8=08-03-2015
+D8_L=8
+D8_L1=[72847]Project Opened.
+D8_L2=[72864]Project Closed.
+D8_L3=[72893]Project Opened.
+D8_L4=[72966]Started Editing.
+D8_L5=[73507]Stopped Editing.
+D8_L6=[74308]Started Editing.
+D8_L7=[74755]Stopped Editing.
+D8_E=7
+D8_D=0
+D8_L8=[74846]Project Closed.
+D9=09-03-2015
+D9_L=4
+D9_L1=[60425]Project Opened.
+D9_L2=[60435]Project Closed.
+D9_L3=[60874]Project Opened.
+D9_L4=[60918]Project Closed.
+D10=10-03-2015
+D10_L=8
+D10_L1=[55602]Project Opened.
+D10_L2=[55623]Started Editing.
+D10_L3=[55761]Stopped Editing.
+D10_E=4
+D10_D=0
+D10_L4=[55761]Project Closed.
+D10_L5=[57097]Project Opened.
+D10_L6=[57116]Started Editing.
+D10_L7=[57128]Stopped Editing.
+D10_L8=[57128]Project Closed.
+D11=12-03-2015
+D11_L=4
+D11_L1=[64186]Project Opened.
+D11_L2=[64199]Started Editing.
+D11_L3=[64429]Stopped Editing.
+D11_E=4
+D11_D=0
+D11_L4=[64429]Project Closed.
+D12=17-03-2015
+D12_L=2
+D12_L1=[62816]Project Opened.
+D12_L2=[62874]Project Closed.
+
+[Opened Files]
+1=Slave.c
+t1=17
+Count=1
+2=..\bb_18f46k22 Slave_18ifr_Filtro3\Slave.c
+t2=177
+[Units]
+Count=1
+1=Slave (main)

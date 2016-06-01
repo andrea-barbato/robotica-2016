@@ -1,0 +1,75 @@
+[PROJECT]
+Target=Elettro.hex
+Processor_Text=PIC18F458
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=Elettro.c
+[Elettro.c]
+Type=4
+[mru-list]
+1=Elettro.c
+
+[defines]
+buildcount=42
+
+[Opened Files]
+1=Elettro.c
+t1=1
+2=testVT.c
+t2=262
+3=..\Main\Yasa\Main State Machine\3. Rome 2016\3.1 Main Play\global.c
+t3=93
+Count=2
+
+[ProjectLog]
+Days=3
+D1=07-11-2015
+D1_L=16
+D1_L1=[52086]Stopped Editing.
+D1_L2=[63920]Started Editing.
+D1_L3=[64229]Stopped Editing.
+D1_L4=[64826]Started Editing.
+D1_L5=[65637]Stopped Editing.
+D1_L6=[65717]Started Editing.
+D1_L7=[66827]Stopped Editing.
+D1_L8=[66868]Started Editing.
+D1_L9=[67388]Stopped Editing.
+D1_L10=[67565]Started Editing.
+D1_L11=[70002]Stopped Editing.
+D1_L12=[70112]Started Editing.
+D1_L13=[71745]Stopped Editing.
+D1_L14=[73146]Started Editing.
+D1_L15=[73798]Stopped Editing.
+TotalEdit=170
+TotalDebug=0
+D1_E=100
+D1_D=0
+D1_L16=[74370]Project Closed.
+D2=10-11-2015
+D2_L=10
+D2_L1=[66520]Project Opened.
+D2_L2=[66605]Started Editing.
+D2_L3=[69051]Stopped Editing.
+D2_L4=[69057]Started Editing.
+D2_L5=[70503]Stopped Editing.
+D2_L6=[71188]Started Editing.
+D2_L7=[71920]Stopped Editing.
+D2_L8=[72797]Started Editing.
+D2_L9=[72889]Stopped Editing.
+D2_E=64
+D2_D=0
+D2_L10=[72889]Project Closed.
+D3=19-11-2015
+D3_L=6
+D3_L1=[56543]Project Opened.
+D3_L2=[56587]Started Editing.
+D3_L3=[56908]Stopped Editing.
+D3_L4=[57193]Started Editing.
+D3_L5=[57790]Stopped Editing.
+D3_E=6
+D3_D=0
+D3_L6=[60916]Project Closed.
+[Units]
+Count=1
+1=Elettro (main)

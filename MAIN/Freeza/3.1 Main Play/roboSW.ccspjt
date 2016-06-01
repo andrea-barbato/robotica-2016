@@ -1,0 +1,56 @@
+[PROJECT]
+Target=roboSW.hex
+Processor_Text=PIC18F87K22
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=roboSW.c
+[roboSW.c]
+Type=4
+[mru-list]
+1=roboSW.c
+
+[defines]
+buildcount=24
+
+[Opened Files]
+1=roboSW.c
+t1=245
+2=underground.c
+t2=1
+Count=4
+3=IFR.c
+t3=1
+4=fz_config.h
+t4=1
+5=motorDrvYasa.c
+t5=127
+6=smartMemory.c
+t6=1
+7=compass.c
+t7=53
+8=ultrasuoni.c
+t8=140
+
+[ProjectLog]
+Days=1
+D1=16-02-2016
+D1_L=11
+D1_L1=[50827]Stopped Editing.
+D1_L2=[53094]Started Editing.
+D1_L3=[54276]Stopped Editing.
+D1_L4=[54308]Started Editing.
+D1_L5=[56860]Stopped Editing.
+D1_L6=[57425]Started Editing.
+D1_L7=[57726]Stopped Editing.
+D1_L8=[58025]Project Opened.
+D1_L9=[58034]Started Editing.
+D1_L10=[58544]Stopped Editing.
+TotalEdit=9
+TotalDebug=0
+D1_E=9
+D1_D=0
+D1_L11=[58544]Project Closed.
+[Units]
+Count=1
+1=roboSW (main)

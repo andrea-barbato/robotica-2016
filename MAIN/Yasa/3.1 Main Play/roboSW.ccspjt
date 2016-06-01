@@ -1,0 +1,68 @@
+[PROJECT]
+Target=roboSW.hex
+Processor_Text=PIC18F87K22
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=roboSW.c
+[roboSW.c]
+Type=4
+[mru-list]
+1=roboSW.c
+
+[defines]
+buildcount=16
+
+[ProjectLog]
+Days=2
+D1=16-02-2016
+D1_L=1
+D1_L1=[62334]Project Closed.
+D2=18-02-2016
+D2_L=22
+D2_L1=[54933]Project Opened.
+D2_L2=[54951]Started Editing.
+D2_L3=[55087]Project Opened.
+D2_L4=[55407]Started Editing.
+D2_L5=[56098]Stopped Editing.
+TotalEdit=36
+TotalDebug=0
+D2_E=36
+D2_D=0
+D2_L6=[56098]Project Closed.
+D2_L7=[56868]Project Opened.
+D2_L8=[56892]Started Editing.
+D2_L9=[57192]Stopped Editing.
+D2_L10=[57397]Project Closed.
+D2_L11=[58393]Project Opened.
+D2_L12=[58582]Started Editing.
+D2_L13=[58669]Stopped Editing.
+D2_L14=[58669]Project Closed.
+D2_L15=[58681]Project Opened.
+D2_L16=[58863]Started Editing.
+D2_L17=[59339]Stopped Editing.
+D2_L18=[59874]Started Editing.
+D2_L19=[60643]Stopped Editing.
+D2_L20=[61391]Started Editing.
+D2_L21=[61951]Stopped Editing.
+D2_L22=[61951]Project Closed.
+
+[Opened Files]
+1=roboSW.c
+t1=128
+2=underground.c
+t2=1
+Count=6
+3=motorDrvYasa.c
+t3=1
+4=IFR.c
+t4=142
+5=utility.c
+t5=142
+6=smartMemory.c
+t6=1
+7=global.c
+t7=46
+[Units]
+Count=1
+1=roboSW (main)

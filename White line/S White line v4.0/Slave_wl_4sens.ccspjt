@@ -1,0 +1,66 @@
+[PROJECT]
+Target=Slave_wl_4sens.hex
+Processor_Text=PIC16F688
+CCSVersion=5.030
+Compiler=PCM
+[Target Data]
+FileList=Slave_wl_4sens.c
+[Slave_wl_4sens.c]
+Type=4
+[mru-list]
+1=Slave_wl_4sens.c
+
+[defines]
+buildcount=10
+
+[ProjectLog]
+Days=4
+D1=21-02-2015
+D1_L=5
+D1_L1=[68029]Project Closed.
+D1_L2=[68127]Project Opened.
+D1_L3=[68147]Started Editing.
+D1_L4=[68450]Stopped Editing.
+TotalEdit=7
+TotalDebug=0
+D1_E=1
+D1_D=0
+D1_L5=[69675]Project Closed.
+D2=24-02-2015
+D2_L=6
+D2_L1=[54525]Project Opened.
+D2_L2=[54542]Started Editing.
+D2_L3=[54842]Stopped Editing.
+D2_L4=[55100]Started Editing.
+D2_L5=[55401]Stopped Editing.
+D2_E=1
+D2_D=0
+D2_L6=[56081]Project Closed.
+D3=03-03-2015
+D3_L=2
+D3_L1=[62180]Project Opened.
+D3_L2=[63900]Project Closed.
+D4=18-02-2016
+D4_L=10
+D4_L1=[56149]Project Opened.
+D4_L2=[56292]Started Editing.
+D4_L3=[56592]Stopped Editing.
+D4_L4=[56641]Started Editing.
+D4_L5=[56859]Stopped Editing.
+D4_E=5
+D4_D=0
+D4_L6=[56859]Project Closed.
+D4_L7=[57465]Project Opened.
+D4_L8=[57477]Started Editing.
+D4_L9=[57777]Stopped Editing.
+D4_L10=[57809]Project Closed.
+
+[Opened Files]
+1=Slave_wl_4sens.c
+t1=67
+Count=1
+2=E:\DISCO_D\Desktop\Programmi\Superiori\Robotica\2016\MAIN\Yasa\3.1 Main Play\roboSW.c
+t2=32
+[Units]
+Count=1
+1=Slave_wl_4sens (main)

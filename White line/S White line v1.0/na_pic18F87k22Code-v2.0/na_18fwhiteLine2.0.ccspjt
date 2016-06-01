@@ -1,0 +1,42 @@
+[PROJECT]
+Target=na_18fwhiteLine2.0.hex
+Processor_Text=PIC18F87K22
+CCSVerions=5.006
+Compiler=PCH
+CCSVersion=5.030
+[Target Data]
+FileList=na_18fwhiteLine2.0.c
+[Directories]
+Include=C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Drivers\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_pic18F87k22Code-v2.0\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_pic18F87k22Code-v2.0\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_pic18F87k22Code-v2.0\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_pic18F87k22Code-v2.0\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\
+[P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_pic18F87k22Code-v2.0\na_18fwhiteLine2.0]
+Type=4
+[mru-list]
+1=na_18fwhiteLine2.0.c
+[Opened Files]
+1=na_18fwhiteLine2.0.c
+2=
+3=na_80iodevicev3.c
+4=
+t1=89
+Count=1
+[na_18fwhiteLine2.0.c]
+Type=4
+
+[ProjectLog]
+Days=1
+D1=21-02-2015
+D1_L=4
+D1_L1=[63903]Project Opened.
+D1_L2=[64053]Started Editing.
+D1_L3=[64382]Stopped Editing.
+TotalEdit=1
+TotalDebug=0
+D1_E=1
+D1_D=0
+D1_L4=[64482]Project Closed.
+[Units]
+Count=1
+1=na_18fwhiteLine2.0 (main)
+
+[defines]
+buildcount=1

@@ -1,0 +1,24 @@
+[PROJECT]
+Target=na_whiteLinev1.hex
+Processor_Text=PIC16F688
+CCSVerions=5.006
+Compiler=PCM
+CCSVersion=5.006
+Processor=0x6688
+[Target Data]
+FileList=na_whiteLinev1.c
+[Directories]
+Include=C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Drivers\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_whiteLine-v1.0\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_whiteLine-v1.0\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_whiteLine-v1.0\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_whiteLine-v1.0\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\
+[P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_whiteLine-v1.0\na_whiteLinev1]
+Type=4
+[mru-list]
+1=na_whiteLinev1.c
+[Opened Files]
+1=na_whiteLinev1.c
+2=
+3=
+[na_whiteLinev1.c]
+Type=4
+[Units]
+Count=1
+1=na_whiteLinev1 (main)

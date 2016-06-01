@@ -1,0 +1,25 @@
+[PROJECT]
+Target=na_18fwhiteLine2.0.hex
+Processor_Text=PIC18F87K22
+CCSVerions=5.006
+Compiler=PCH
+CCSVersion=5.006
+Processor=0x8722
+[Target Data]
+FileList=na_18fwhiteLine2.0.c
+[Directories]
+Include=C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Drivers\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_pic18F87k22Code-v2.0\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_pic18F87k22Code-v2.0\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_pic18F87k22Code-v2.0\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\
+[P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_pic18F87k22Code-v2.0\na_18fwhiteLine2.0]
+Type=4
+[mru-list]
+1=na_18fwhiteLine2.0.c
+[Opened Files]
+1=na_18fwhiteLine2.0.c
+2=na_18fwhiteLine2.0.h
+3=
+4=
+[na_18fwhiteLine2.0.c]
+Type=4
+[Units]
+Count=1
+1=na_18fwhiteLine2.0 (main)

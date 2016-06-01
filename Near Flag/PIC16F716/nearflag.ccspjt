@@ -1,0 +1,44 @@
+[PROJECT]
+Target=nearflag.hex
+Processor_Text=PIC16F716
+CCSVerions=5.030
+Compiler=PCM
+CCSVersion=5.030
+[Target Data]
+FileList=nearflag.c
+[Directories]
+Include=
+[C:\Users\Andrea\Desktop\Programmi\Robotica\2015\Near Flag\PIC16F716\nearflag]
+Type=4
+[mru-list]
+1=nearflag.c
+
+[ProjectLog]
+Days=1
+D1=21-03-2015
+D1_L=6
+D1_L1=[606]Project Opened.
+D1_L2=[617]Started Editing.
+D1_L3=[1329]Stopped Editing.
+D1_L4=[1783]Started Editing.
+D1_L5=[2644]Stopped Editing.
+TotalEdit=17
+TotalDebug=0
+D1_E=17
+D1_D=0
+D1_L6=[2714]Project Closed.
+
+[Opened Files]
+1=nearflag.c
+t1=10
+Count=2
+2=nearflag.h
+t2=1
+
+[defines]
+buildcount=11
+[nearflag.c]
+Type=4
+[Units]
+Count=1
+1=nearflag (main)

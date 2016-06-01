@@ -1,0 +1,51 @@
+[PROJECT]
+Target=naUlt_SFR08CA.hex
+Processor_Text=PIC18F87K22
+CCSVersion=5.030
+Compiler=PCH
+[Target Data]
+FileList=naUlt_SFR08CA.c
+[naUlt_SFR08CA.c]
+Type=4
+[mru-list]
+1=naUlt_SFR08CA.c
+
+[defines]
+buildcount=4
+
+[ProjectLog]
+Days=3
+D1=20-03-2015
+D1_L=4
+D1_L1=[67852]Stopped Editing.
+D1_L2=[68006]Started Editing.
+D1_L3=[68075]Stopped Editing.
+TotalEdit=3
+TotalDebug=0
+D1_E=2
+D1_D=0
+D1_L4=[68075]Project Closed.
+D2=24-03-2015
+D2_L=4
+D2_L1=[51034]Project Opened.
+D2_L2=[51063]Started Editing.
+D2_L3=[51364]Stopped Editing.
+D2_E=1
+D2_D=0
+D2_L4=[51366]Project Closed.
+D3=27-07-2015
+D3_L=2
+D3_L1=[57630]Project Opened.
+D3_L2=[61383]Project Closed.
+
+[Opened Files]
+1=naUlt_SFR08CA.c
+t1=1
+2=na_srf08.c
+t2=65
+3=..\Programmi\Robotica\2015\Main\Livius\Main state Machine\1.10 Main Play\motorDrvYasa.c
+t3=1
+Count=2
+[Units]
+Count=1
+1=naUlt_SFR08CA (main)

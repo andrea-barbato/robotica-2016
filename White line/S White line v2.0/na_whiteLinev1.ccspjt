@@ -1,0 +1,76 @@
+[PROJECT]
+Target=na_whiteLinev1.hex
+Processor_Text=PIC16F688
+CCSVerions=5.006
+Compiler=PCM
+CCSVersion=5.030
+Processor=0x6688
+[Target Data]
+FileList=na_whiteLinev1.c
+[Directories]
+Include=C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Drivers\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_whiteLine-lastOperativeCode\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_whiteLine-lastOperativeCode\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_whiteLine-lastOperativeCode-lastOperativeCode\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\;P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_whiteLine-lastOperativeCode\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\C:\Program Files (x86)\Elettronica\Pic\Compilers\Ccs\PicC\Devices\
+[P:\Scuola\Robotica\liviusSPT-SensorWhiteLine\simProteus\na_whiteLine-lastOperativeCode\na_whiteLinev1]
+Type=4
+[mru-list]
+1=na_whiteLinev1.c
+[Opened Files]
+1=na_whiteLinev1.c
+2=na_whiteLinev1.h
+3=16F688.h
+t1=1
+t2=1
+Count=3
+t3=1
+[na_whiteLinev1.c]
+Type=4
+
+[ProjectLog]
+Days=3
+D1=24-01-2015
+D1_L=2
+D1_L1=[56195]Project Opened.
+D1_L2=[56992]Project Closed.
+D2=27-01-2015
+D2_L=18
+D2_L1=[55845]Project Opened.
+D2_L2=[56088]Started Editing.
+D2_L3=[56695]Stopped Editing.
+D2_L4=[56951]Started Editing.
+D2_L5=[57394]Stopped Editing.
+TotalEdit=38
+TotalDebug=0
+D2_E=36
+D2_D=0
+D2_L6=[57394]Project Closed.
+D2_L7=[57650]Project Opened.
+D2_L8=[58413]Started Editing.
+D2_L9=[58743]Stopped Editing.
+D2_L10=[58743]Project Closed.
+D2_L11=[58753]Project Opened.
+D2_L12=[58773]Project Closed.
+D2_L13=[58830]Project Opened.
+D2_L14=[58918]Started Editing.
+D2_L15=[59903]Stopped Editing.
+D2_L16=[59952]Started Editing.
+D2_L17=[60232]Stopped Editing.
+D2_L18=[60232]Project Closed.
+D3=07-02-2015
+D3_L=10
+D3_L1=[38097]Project Opened.
+D3_L2=[38206]Project Closed.
+D3_L3=[38814]Project Opened.
+D3_L4=[38833]Started Editing.
+D3_L5=[39150]Stopped Editing.
+D3_E=2
+D3_D=0
+D3_L6=[39253]Project Closed.
+D3_L7=[55895]Project Opened.
+D3_L8=[55957]Started Editing.
+D3_L9=[56260]Stopped Editing.
+D3_L10=[56283]Project Closed.
+
+[defines]
+buildcount=9
+[Units]
+Count=1
+1=na_whiteLinev1 (main)
