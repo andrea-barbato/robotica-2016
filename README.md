@@ -219,7 +219,9 @@ Lo sketch `Near Flag/Arduino/nearFlagArduino/nearFlagArduino.ino` si apre con l'
 
 ## Autori
 
-Ogni file indica i suoi autori nell'intestazione; le sigle sono `na` (Nicola Amoroso) e `bb` (Andrea Barbato).
+Dove un file ha l'intestazione, indica i suoi autori; le sigle sono `na` (Nicola Amoroso) e `bb` (Andrea
+Barbato). Non hanno intestazione `roboSW.c`, gli `Slave.c` delle cartelle `bb_`, `smartMemory.c`,
+`Slave_wl_4sens.c`, `nearflag.c`, `nearFlagArduino.ino` e `na_srf08.c`.
 
 - **Andrea Barbato**: lo slave IR (le cartelle `bb_18f46k22 ...` e la libreria `bb_ham.c`), la logica di gioco
   (`virtualSpace.c`, `Movement.c`, `Play.c`, gran parte di `utility.c` e di `IFR.c`).
@@ -228,7 +230,9 @@ Ogni file indica i suoi autori nell'intestazione; le sigle sono `na` (Nicola Amo
   ultrasuoni (`showUS()` in `ultrasuoni.c`).
 - **Nicola Amoroso**: le librerie con prefisso `na_` e i file con l'intestazione `(C)na` (configurazioni,
   `global.c`, driver dei motori, test all'accensione, telemetria), la prima versione dello slave linea bianca,
-  il cambio indirizzo degli SRF08, la libreria seriale `na_RS232VT`.
+  il cambio indirizzo degli SRF08, la libreria seriale `na_RS232VTf.c`. La sua coda di ricezione è stata
+  riscritta nel 2026: quella del 2012 riprendeva l'esempio `ex_Sisr.c` del compilatore CCS, che non si può
+  ridistribuire.
 
 ## Storia
 
@@ -239,7 +243,7 @@ Diversi pezzi sono più vecchi e nei file portano la loro data:
 
 | Pezzo | Data nei file |
 |---|---|
-| libreria seriale `na_RS232VT` di Nicola Amoroso, usata in `testVT` | 2012 |
+| libreria seriale `na_RS232VTf.c` di Nicola Amoroso, usata in `testVT` | 2012 (coda di ricezione riscritta nel 2026) |
 | primo slave linea bianca di Nicola Amoroso, da cui parte `White line` | giugno 2013 |
 | struttura `robo` in `global.c` | 03/02/2014 (na) e 01/02/2015 (bb) |
 | telemetria `na_roboTelemetria.c` | marzo 2014 |
