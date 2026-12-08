@@ -78,100 +78,57 @@ void showLCD(void){
 \*-------------------------*/
 /***********************************************
 * autor: Andrea Barbato                        *
+* Function: pesoLato                           *
+* Il peso di un lato per toOne: N=1, E=2, S=4, *
+* O=7. La somma di due lati diversi e' unica,  *
+* quindi dice da sola la combinazione.         *
+* flagWl a TRUE per i codici della whiteLine   *
+* (N2, E2, S2, O2), a FALSE per WALL & ZONE.   *
+***********************************************/
+int8 pesoLato(int8 lato, int1 flagWl){
+   if(flagWl){
+      switch(lato){
+         case N2: return(1);
+         case E2: return(2);
+         case S2: return(4);
+         case O2: return(7);
+      }
+   }else{
+      switch(lato){
+         case NORD:  return(1);
+         case EST:   return(2);
+         case SUD:   return(4);
+         case OVEST: return(7);
+      }
+   }
+   return(0);
+}
+
+/***********************************************
+* autor: Andrea Barbato                        *
 * Function: toOne                              *
 * Salva su un'unica variabile le due variabili *
-* temporali, così da renderle più legibili.    *
+* temporali, cosi' da renderle piu' leggibili: *
+* somma i pesi dei due lati (pesoLato) e dalla *
+* somma ricava la combinazione.                *
 * attivare il flag per toOne della whiteLine,  *
 * a FALSE per WALL & ZONE                      *
 ***********************************************/
-//NORD         1
-//NORDOVEST    2     
-//OVEST        3
-//SUDOVEST     4
-//SUD          5
-//SUDEST       6
-//EST          7
-//NORDEST      8
-
 int8 toOne(int8* pfirst, int8* psecond, int1 flagWl){
-   if(flagWl==False) {
-      if((*pfirst==NORD)||(*psecond==NORD)){
-         if((*pfirst==SUD)||(*psecond==SUD))
-            return(SUDNORD);
-         else{
-            if((*pfirst==EST)||(*psecond==EST))
-               return(NORDEST);
-            if((*pfirst==OVEST)||(*psecond==OVEST))
-               return(NORDOVEST);
-         }
-      }
-      if((*pfirst==SUD)||(*psecond==SUD)) {
-         if((*pfirst==NORD)||(*psecond==NORD))
-            return(SUDNORD);
-         else{
-            if((*pfirst==EST)||(*psecond==EST))
-               return(SUDEST);
-            if((*pfirst==OVEST)||(*psecond==OVEST))
-               return(SUDOVEST);
-         }
-      }
-      if(((*pfirst==EST)||(*psecond==EST)) && ((*pfirst==OVEST)||(*psecond==OVEST)))
-         return(ESTOVEST);  
-      if(!*psecond){
-         if(!*pfirst)
-            return(0);
-         else
-            return(*pfirst);
-      }else{
-         if(!*pfirst)
-            return(*psecond);
-      }
-   }else {
-      if((*pfirst==N2)||(*psecond==N2)){
-         if((*pfirst==S2)||(*psecond==S2))
-            return(SUDNORD);
-         else{
-            if((*pfirst==E2)||(*psecond==E2))
-               return(NORDEST);
-            if((*pfirst==O2)||(*psecond==O2))
-               return(NORDOVEST);
-         }
-      }
-      if((*pfirst==S2)||(*psecond==S2)) {
-         if((*pfirst==N2)||(*psecond==N2))
-            return(SUDNORD);
-         else{
-            if((*pfirst==E2)||(*psecond==E2))
-               return(SUDEST);
-            if((*pfirst==O2)||(*psecond==O2))
-               return(SUDOVEST);
-         }
-      }
-      if(((*pfirst==E2)||(*psecond==E2)) && ((*pfirst==O2)||(*psecond==O2)))
-         return(ESTOVEST);
-      if(!*psecond){
-         if(!*pfirst)
-            return(0);
-         else{
-            switch(*pfirst){
-               case N2:
-                  return(NORD);
-                  break;
-               case O2:
-                  return(OVEST);
-                  break;
-               case S2:
-                  return(SUD);
-                  break;
-               case E2:
-                  return(EST);
-                  break;
-            }
-         }
-      }
-   }  
+   switch(pesoLato(*pfirst, flagWl) + pesoLato(*psecond, flagWl)){
+      case 1:  return(NORD);        // n
+      case 2:  return(EST);         // e
+      case 4:  return(SUD);         // s
+      case 7:  return(OVEST);       // o
+      case 3:  return(NORDEST);     // n+e
+      case 5:  return(SUDNORD);     // n+s
+      case 8:  return(NORDOVEST);   // n+o
+      case 6:  return(SUDEST);      // s+e
+      case 11: return(SUDOVEST);    // s+o
+      case 9:  return(ESTOVEST);    // e+o
+   }
+   return(0);                       // nessun lato
 }
-
 /***********************************************
 * autor: Andrea Barbato                        *
 * Function: loadField                          * 
