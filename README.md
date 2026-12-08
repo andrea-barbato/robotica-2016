@@ -205,12 +205,12 @@ Mancano alcuni file, lasciati fuori di proposito perché la loro licenza non ne 
 |---|---|---|
 | `18F87K22.h`, `18F46K22.h`, `16F688.h`, `16F716.h`, `18F458.h` | tutti i progetti | installazione di CCS, cartella `Devices` |
 | `math.h`, `string.h`, `stdlib.h` | `MAIN`, `testVT` | installazione di CCS, cartella `Drivers` |
-| `nabb_lcd4x20D2Free.c` | `MAIN` | driver del display LCD 4x20, derivato da quello di CCS |
-| `na_lcd_4x20D2Free.c` | `Ball infrared/1.Test/18F87K22_1_Master`, `Ball infrared/1.Test/ALL SEND/Master`, `White line/S White line v1.0/na_pic18F87k22Code-v2.0` | come sopra |
-| `na_lcd4x20D2Free.c` | `na_ultSfr08_ChangeAddress`, `testVT` | come sopra |
 
-Chi ha CCS può partire dal driver LCD del compilatore e adattarlo al display 4x20: il codice usa
-`lcd_init()`, `lcd_putc()` e `lcd_gotoxy()`.
+Il driver del display LCD 4x20 invece c'è, riscritto da zero nel 2026 con le stesse funzioni (`lcd_init()`,
+`lcd_putc()`, `lcd_gotoxy()`) e gli stessi collegamenti (porta D: E su RD0, RS su RD1, dati su RD4-RD7, R/W a
+massa, così RD2 resta libero per il buzzer: da qui "D2Free"). È lo stesso file con i tre nomi che usano i
+programmi: `na_lcd4x20D2Free.c` (`testVT`, `na_ultSfr08_ChangeAddress`), `nabb_lcd4x20D2Free.c` (`MAIN`) e
+`na_lcd_4x20D2Free.c` (`Ball infrared/1.Test`, `White line/S White line v1.0`).
 
 I `.hex` nel repository sono quelli compilati all'epoca. Quelli di `MAIN` sono del febbraio 2016 e quindi non
 contengono la riscrittura di `toOne()` fatta dopo (vedi Storia): per averla bisogna ricompilare.
@@ -232,7 +232,8 @@ Barbato). Non hanno intestazione `roboSW.c`, gli `Slave.c` delle cartelle `bb_`,
   `global.c`, driver dei motori, test all'accensione, telemetria), la prima versione dello slave linea bianca,
   il cambio indirizzo degli SRF08, la libreria seriale `na_RS232VTf.c`. La sua coda di ricezione è stata
   riscritta nel 2026: quella del 2012 riprendeva l'esempio `ex_Sisr.c` del compilatore CCS, che non si può
-  ridistribuire.
+  ridistribuire. Per lo stesso motivo nel 2026 è stato riscritto da zero il driver del display LCD 4x20, che
+  all'epoca era il driver LCD d'esempio di CCS adattato.
 
 ## Storia
 
@@ -255,8 +256,9 @@ Diversi pezzi sono più vecchi e nei file portano la loro data:
 | cambio indirizzo degli SRF08 | marzo - luglio 2015 |
 | `testVT` | novembre 2015 |
 
-Nel 2026 il codice è arrivato su GitHub. L'unica modifica al codice originale è la riscrittura di `toOne()` con i
-pesi dei lati, che dà lo stesso risultato della vecchia in tutti i casi che quella gestiva.
+Nel 2026 il codice è arrivato su GitHub. Le modifiche al codice originale sono la riscrittura di `toOne()` con i
+pesi dei lati, che dà lo stesso risultato della vecchia in tutti i casi che quella gestiva, e i due pezzi
+riscritti da zero perché derivati da esempi di CCS: la coda di ricezione seriale e il driver del display.
 
 ## Licenza
 
