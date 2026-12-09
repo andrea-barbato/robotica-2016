@@ -1,5 +1,7 @@
 # robotica-2016
 
+Italiano · [English](README.en.md)
+
 Firmware dei robot da calcio costruiti alle superiori nel 2016. Ogni robot cerca una palla che emette
 infrarossi, la raggiunge e la porta verso la porta avversaria senza uscire dal campo, che è delimitato da linee
 bianche. La scheda principale, un PIC18F87K22, comanda quattro motori e legge su un bus I²C la
